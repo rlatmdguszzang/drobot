@@ -1,0 +1,21 @@
+## Title : m0609_basic_2
+## Time : 2026-12-31 12:29:02
+
+set_singular_handling(DR_AVOID)
+set_velj(60.0)
+set_accj(100.0)
+set_velx(250.0, 80.625, DR_OFF)
+set_accx(1000.0, 322.5)
+gLoop122902379 = 0
+while gLoop122902379 < 1:
+    # MoveJNode
+    movej(posj(0.00, 0.00, 90.00, 0.00, 90.00, 0.00), radius=0.00, ra=DR_MV_RA_DUPLICATE)
+    # MoveLNode
+    movel(posx(571.81, 220.40, 216.52, 6.43, 179.21, 6.09), radius=0.00, ref=0, mod=DR_MV_MOD_ABS, ra=DR_MV_RA_DUPLICATE, app_type=DR_MV_APP_NONE)
+    # MoveLNode
+    movel(posx(582.51, 223.88, -12.62, 76.52, -179.91, 76.18), radius=0.00, ref=0, mod=DR_MV_MOD_ABS, ra=DR_MV_RA_DUPLICATE, app_type=DR_MV_APP_NONE)
+    # MoveLNode
+    movel(posx(571.81, 220.40, 216.52, 6.43, 179.21, 6.09), radius=0.00, ref=0, mod=DR_MV_MOD_ABS, ra=DR_MV_RA_DUPLICATE, app_type=DR_MV_APP_NONE)
+    # MoveJNode
+    movej(posj(0.00, 0.00, 90.00, 0.00, 90.00, 0.00), radius=0.00, ra=DR_MV_RA_DUPLICATE)
+    gLoop122902379 = gLoop122902379 + 1
